@@ -82,3 +82,18 @@ h1,h2,h3{font-family:var(--font-heading)}
 .topbar,.topbar-solid{background:rgba(37,37,28,.96);transition:none}
 @media(max-width:450px){.topbar,.topbar-solid{padding:0 8px}.nav-right{margin-right:0}.menu-toggle{padding:5px}}
 @media(max-width:360px){.topbar,.topbar-solid{height:96px;padding:8px 4px;align-items:flex-start}.nav-right{position:absolute;left:4px;bottom:4px;margin:0}.menu-toggle{position:absolute;right:4px;bottom:4px;padding:5px}.nav{top:96px}html{scroll-padding-top:98px}}
+
+.footer-location{display:grid;grid-template-columns:minmax(220px,.8fr) 1.2fr;gap:38px;align-items:center;padding:34px 0;border-bottom:1px solid #ececec33}
+.footer-location-copy{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+.footer-location-copy p{margin:0;color:#f3dab7;font-size:10px;font-weight:700;letter-spacing:.17em}
+.footer-location-copy strong{font-size:15px;line-height:1.7;font-weight:500}
+.footer-location-copy a{display:inline-flex;align-items:center;gap:8px;color:#f3dab7;font-size:12px;border-bottom:1px solid #f3dab788;padding-bottom:7px}
+.footer-location iframe{display:block;width:100%;height:230px;border:0;filter:grayscale(.3) contrast(.95)}
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:20;display:inline-flex;align-items:center;gap:10px;padding:15px 19px;border-radius:999px;background:#25d366;color:#142017;font-size:13px;font-weight:700;box-shadow:0 9px 28px #0005;will-change:transform}
+.whatsapp-float:hover{background:#37e477}
+.button{transition:background-color .2s,color .2s}
+@media(max-width:700px){.footer-location{grid-template-columns:1fr;gap:22px;padding:28px 0}.footer-location iframe{height:210px}.whatsapp-float{right:14px;bottom:14px;padding:14px;border-radius:50%;width:54px;height:54px;justify-content:center}.whatsapp-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}}
+.back-top{position:fixed;right:24px;bottom:86px;z-index:20;width:54px;height:54px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:#f3dab7;color:#25251c;box-shadow:0 9px 28px #0005}
+.back-top:hover{background:#ececec}
+.whatsapp-float{height:52px;padding:0 20px}
+@media(max-width:700px){.back-top{right:14px;bottom:78px;width:54px;height:54px}.whatsapp-float{height:54px;padding:14px}}
