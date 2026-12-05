@@ -82,6 +82,7 @@ h1,h2,h3{font-family:var(--font-heading)}
 .topbar,.topbar-solid{background:rgba(37,37,28,.96);transition:none}
 @media(max-width:450px){.topbar,.topbar-solid{padding:0 8px}.nav-right{margin-right:0}.menu-toggle{padding:5px}}
 @media(max-width:360px){.topbar,.topbar-solid{height:96px;padding:8px 4px;align-items:flex-start}.nav-right{position:absolute;left:4px;bottom:4px;margin:0}.menu-toggle{position:absolute;right:4px;bottom:4px;padding:5px}.nav{top:96px}html{scroll-padding-top:98px}}
+.brand img,.footer-logo img{filter:none;mix-blend-mode:normal;object-fit:contain}
 
 .footer-location{display:grid;grid-template-columns:minmax(220px,.8fr) 1.2fr;gap:38px;align-items:center;padding:34px 0;border-bottom:1px solid #ececec33}
 .footer-location-copy{display:flex;flex-direction:column;align-items:flex-start;gap:15px}
